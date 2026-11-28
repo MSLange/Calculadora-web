@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora Web</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <header><h1>Calculadora</h1><button id="theme" aria-label="Alternar tema">☀ / ☾</button></header>
+    <div class="screen"><div id="expression"></div><output id="display" aria-live="polite">0</output></div>
+    <div class="keys">
+      <button data-key="C" class="special">C</button><button data-key="Backspace" class="special" aria-label="Apagar último dígito">⌫</button><button data-key="%" class="special">%</button><button data-key="/" class="operator">÷</button>
+      <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button data-key="*" class="operator">×</button>
+      <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="-" class="operator">−</button>
+      <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="+" class="operator">+</button>
+      <button data-key="sqrt" class="special">√</button><button data-key="0">0</button><button data-key=".">,</button><button data-key="=" class="equals">=</button>
+    </div>
+    <section class="history"><header><h2>Histórico</h2><button id="clear-history">Limpar</button></header><ol id="history"></ol></section>
+  </main>
+</body>
+</html>
